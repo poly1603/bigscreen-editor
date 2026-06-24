@@ -1,0 +1,28 @@
+{
+  "name": "bigscreen-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "大屏可视化编辑系统 Monorepo 工作空间",
+  "scripts": {
+    "dev": "pnpm -C playground dev",
+    "build:all": "pnpm -r --filter './packages/*' build",
+    "build:utils": "pnpm -C packages/utils build",
+    "build:core": "pnpm -C packages/core build",
+    "build:theme": "pnpm -C packages/theme build",
+    "build:canvas": "pnpm -C packages/canvas build",
+    "build:materials": "pnpm -C packages/materials build",
+    "build:datasource": "pnpm -C packages/datasource build",
+    "build:animation": "pnpm -C packages/animation build",
+    "build:dialog": "pnpm -C packages/dialog build",
+    "build:interact": "pnpm -C packages/interact build",
+    "build:template": "pnpm -C packages/template build",
+    "build:export": "pnpm -C packages/export build",
+    "build:editor": "pnpm -C packages/editor build",
+    "clean": "pnpm -r exec rm -rf dist",
+    "playground": "pnpm -C playground dev"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

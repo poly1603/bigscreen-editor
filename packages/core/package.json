@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/core",
+  "version": "1.0.0",
+  "main": "dist/core.cjs.js",
+  "module": "dist/core.esm.js",
+  "types": "dist/core.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/utils": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4", "pinia": "^2.1" }
+}

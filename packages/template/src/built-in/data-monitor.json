@@ -1,0 +1,91 @@
+{
+  "id": "tpl-data-monitor",
+  "name": "数据监控中心",
+  "description": "适用于服务器监控、业务指标监控等场景",
+  "category": "monitor",
+  "thumbnail": "",
+  "tags": ["监控", "数据", "指标"],
+  "config": {
+    "meta": { "name": "数据监控中心", "version": "1.0.0", "createdAt": "", "updatedAt": "" },
+    "canvas": { "width": 1920, "height": 1080, "columns": 24, "rowHeight": 45, "backgroundColor": "#0a0e27", "backgroundSize": "cover", "fontFamily": "sans-serif", "fitMode": "vw" },
+    "theme": "tech-blue",
+    "pages": [
+      {
+        "id": "page-home",
+        "name": "监控总览",
+        "path": "/home",
+        "order": 1,
+        "widgets": [
+          {
+            "id": "w-title", "type": "title-01",
+            "grid": { "x": 0, "y": 0, "w": 24, "h": 2 },
+            "props": { "text": "数据监控中心", "fontSize": 28, "color": "#ffffff", "decoColor": "#00d4ff", "fontWeight": "bold", "position": "center" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-stat-1", "type": "statistic-card",
+            "grid": { "x": 0, "y": 3, "w": 6, "h": 4 },
+            "props": { "title": "在线用户", "value": 28456, "suffix": "人", "icon": "👥", "trend": "up", "trendValue": 12.5, "valueColor": "#00d4ff", "valueFontSize": 32, "layout": "vertical" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-stat-2", "type": "statistic-card",
+            "grid": { "x": 6, "y": 3, "w": 6, "h": 4 },
+            "props": { "title": "今日请求", "value": 1584320, "suffix": "次", "icon": "📡", "trend": "up", "trendValue": 8.3, "valueColor": "#00ff88", "valueFontSize": 32, "layout": "vertical" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-stat-3", "type": "statistic-card",
+            "grid": { "x": 12, "y": 3, "w": 6, "h": 4 },
+            "props": { "title": "响应时间", "value": 23, "suffix": "ms", "icon": "⚡", "trend": "down", "trendValue": 5.2, "valueColor": "#ffb800", "valueFontSize": 32, "layout": "vertical" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-stat-4", "type": "statistic-card",
+            "grid": { "x": 18, "y": 3, "w": 6, "h": 4 },
+            "props": { "title": "错误率", "value": 0.12, "suffix": "%", "icon": "⚠️", "trend": "down", "trendValue": 2.1, "valueColor": "#ff4757", "valueFontSize": 32, "layout": "vertical" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-bar", "type": "bar-chart",
+            "grid": { "x": 0, "y": 8, "w": 12, "h": 7 },
+            "props": { "color": "#00d4ff", "colorEnd": "rgba(0,212,255,0.2)", "showLabel": true, "barWidth": 20, "showXAxis": true, "showYAxis": true, "showGrid": true },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-line", "type": "line-chart",
+            "grid": { "x": 12, "y": 8, "w": 12, "h": 7 },
+            "props": { "smooth": true, "areaStyle": true, "lineWidth": 2, "color": "#00ff88", "showSymbol": true },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-pie", "type": "pie-chart",
+            "grid": { "x": 0, "y": 16, "w": 8, "h": 8 },
+            "props": { "variant": "ring", "radius": 70, "innerRadius": 50, "showLabel": true, "showLegend": true },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          },
+          {
+            "id": "w-table", "type": "table",
+            "grid": { "x": 8, "y": 16, "w": 16, "h": 8 },
+            "props": { "stripe": true, "scroll": true, "scrollSpeed": 30, "headerBg": "rgba(0,212,255,0.1)", "headerColor": "#00d4ff" },
+            "style": {}, "visible": true, "locked": false, "animations": [], "events": []
+          }
+        ]
+      }
+    ],
+    "dialogs": [],
+    "globalVariables": [],
+    "globalDataSources": [],
+    "globalStyles": {},
+    "menu": { "enabled": false, "position": "top", "style": "tab", "items": [], "appearance": { "backgroundColor": "rgba(6,30,61,0.85)", "textColor": "rgba(255,255,255,0.7)", "activeColor": "#00d4ff", "fontSize": 16, "height": 56, "iconSize": 20 } }
+  },
+  "customizable": {
+    "colors": [
+      { "key": "primaryColor", "label": "主色调", "type": "color", "defaultValue": "#00d4ff" },
+      { "key": "accentColor", "label": "强调色", "type": "color", "defaultValue": "#00ff88" }
+    ],
+    "texts": [
+      { "key": "title", "label": "大屏标题", "defaultValue": "数据监控中心" }
+    ]
+  }
+}

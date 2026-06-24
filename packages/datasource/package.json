@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/datasource",
+  "version": "1.0.0",
+  "main": "dist/datasource.cjs.js",
+  "module": "dist/datasource.esm.js",
+  "types": "dist/datasource.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*", "@bigscreen/utils": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4" }
+}

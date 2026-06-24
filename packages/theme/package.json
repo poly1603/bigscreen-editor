@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/theme",
+  "version": "1.0.0",
+  "main": "dist/theme.cjs.js",
+  "module": "dist/theme.esm.js",
+  "types": "dist/theme.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4" }
+}

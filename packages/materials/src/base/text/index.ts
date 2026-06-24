@@ -1,0 +1,32 @@
+import { defineMaterial } from '@bigscreen/core'
+
+export default defineMaterial({
+  type: 'text',
+  name: '文本',
+  category: 'base',
+  icon: 'type',
+  defaultSize: { w: 6, h: 2 },
+  minSize: { w: 2, h: 1 },
+  component: () => import('./TextWidget.vue'),
+  propsSchema: [
+    { key: 'content', label: '文本内容', type: 'textarea', defaultValue: '请输入文本', group: '内容' },
+    { key: 'fontSize', label: '字号', type: 'number', defaultValue: 16, min: 8, max: 120, unit: 'px', group: '样式' },
+    { key: 'fontWeight', label: '字重', type: 'select', defaultValue: 'normal', group: '样式',
+      options: [{ label: '常规', value: 'normal' }, { label: '粗体', value: 'bold' }, { label: '细体', value: '300' }] },
+    { key: 'color', label: '颜色', type: 'color', defaultValue: '#ffffff', group: '样式' },
+    { key: 'textAlign', label: '对齐', type: 'select', defaultValue: 'left', group: '样式',
+      options: [{ label: '左对齐', value: 'left' }, { label: '居中', value: 'center' }, { label: '右对齐', value: 'right' }] },
+    { key: 'lineHeight', label: '行高', type: 'number', defaultValue: 1.5, min: 0.5, max: 3, step: 0.1, group: '样式' },
+    { key: 'letterSpacing', label: '字间距', type: 'number', defaultValue: 0, min: 0, max: 20, unit: 'px', group: '样式' },
+    { key: 'textShadow', label: '文字阴影', type: 'boolean', defaultValue: false, group: '效果' },
+    { key: 'textShadowColor', label: '阴影颜色', type: 'color', defaultValue: 'rgba(0,212,255,0.5)', group: '效果',
+      visibleWhen: { key: 'textShadow', operator: 'eq', value: true } },
+    { key: 'gradient', label: '渐变文字', type: 'boolean', defaultValue: false, group: '效果' },
+    { key: 'gradientColors', label: '渐变色', type: 'gradient', defaultValue: ['#00d4ff', '#00ff88'], group: '效果',
+      visibleWhen: { key: 'gradient', operator: 'eq', value: true } },
+    { key: 'marquee', label: '跑马灯', type: 'boolean', defaultValue: false, group: '高级' },
+    { key: 'marqueeSpeed', label: '滚动速度', type: 'number', defaultValue: 3, min: 1, max: 20, group: '高级',
+      visibleWhen: { key: 'marquee', operator: 'eq', value: true } },
+  ],
+  defaultProps: { content: '请输入文本', fontSize: 16, fontWeight: 'normal', color: '#ffffff', textAlign: 'left' },
+})

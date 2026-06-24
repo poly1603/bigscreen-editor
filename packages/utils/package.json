@@ -1,0 +1,9 @@
+{
+  "name": "@bigscreen/utils",
+  "version": "1.0.0",
+  "main": "dist/utils.cjs.js",
+  "module": "dist/utils.esm.js",
+  "types": "dist/utils.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" }
+}

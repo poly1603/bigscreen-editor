@@ -1,0 +1,15 @@
+{
+  "name": "@bigscreen/materials",
+  "version": "1.0.0",
+  "main": "dist/materials.cjs.js",
+  "module": "dist/materials.esm.js",
+  "types": "dist/materials.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": {
+    "@bigscreen/core": "workspace:*",
+    "@bigscreen/utils": "workspace:*",
+    "@bigscreen/theme": "workspace:*"
+  },
+  "peerDependencies": { "vue": "^3.4", "echarts": "^5.5", "dayjs": "^1.11" }
+}

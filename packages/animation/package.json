@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/animation",
+  "version": "1.0.0",
+  "main": "dist/animation.cjs.js",
+  "module": "dist/animation.esm.js",
+  "types": "dist/animation.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4", "gsap": "^3.12" }
+}

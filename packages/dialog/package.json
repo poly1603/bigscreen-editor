@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/dialog",
+  "version": "1.0.0",
+  "main": "dist/dialog.cjs.js",
+  "module": "dist/dialog.esm.js",
+  "types": "dist/dialog.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*", "@bigscreen/utils": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4" }
+}

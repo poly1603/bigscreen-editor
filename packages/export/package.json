@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/export",
+  "version": "1.0.0",
+  "main": "dist/export.cjs.js",
+  "module": "dist/export.esm.js",
+  "types": "dist/export.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*", "@bigscreen/utils": "workspace:*", "@bigscreen/canvas": "workspace:*" },
+  "peerDependencies": {}
+}

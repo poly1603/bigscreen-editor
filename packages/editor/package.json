@@ -1,0 +1,27 @@
+{
+  "name": "@bigscreen/editor",
+  "version": "1.0.0",
+  "main": "dist/editor.cjs.js",
+  "module": "dist/editor.esm.js",
+  "types": "dist/editor.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": {
+    "@bigscreen/core": "workspace:*",
+    "@bigscreen/utils": "workspace:*",
+    "@bigscreen/canvas": "workspace:*",
+    "@bigscreen/materials": "workspace:*",
+    "@bigscreen/datasource": "workspace:*",
+    "@bigscreen/animation": "workspace:*",
+    "@bigscreen/dialog": "workspace:*",
+    "@bigscreen/interact": "workspace:*",
+    "@bigscreen/theme": "workspace:*",
+    "@bigscreen/template": "workspace:*",
+    "@bigscreen/export": "workspace:*"
+  },
+  "peerDependencies": {
+    "vue": "^3.4",
+    "pinia": "^2.1",
+    "gridstack": "^10.0"
+  }
+}

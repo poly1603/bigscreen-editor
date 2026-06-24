@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/interact",
+  "version": "1.0.0",
+  "main": "dist/interact.cjs.js",
+  "module": "dist/interact.esm.js",
+  "types": "dist/interact.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4" }
+}

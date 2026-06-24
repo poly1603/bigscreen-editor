@@ -1,0 +1,11 @@
+{
+  "name": "@bigscreen/canvas",
+  "version": "1.0.0",
+  "main": "dist/canvas.cjs.js",
+  "module": "dist/canvas.esm.js",
+  "types": "dist/canvas.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "rollup -c rollup.config.ts" },
+  "dependencies": { "@bigscreen/core": "workspace:*", "@bigscreen/utils": "workspace:*" },
+  "peerDependencies": { "vue": "^3.4", "gridstack": "^10.0" }
+}
